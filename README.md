@@ -2,7 +2,7 @@
 <div>
 <h1 align="center">Hey 👋 <br> I'm Aritro Ghosh <br></h1>
   
-<p align="center"><b>A Senior student in Civil Engineering at NIT Durgapur<a href=""></a></b></p>
+<p align="center"><b>An Alumni of NIT Durgapur 2024 Batch<a href=""></a></b></p>
 
 <p align="center"><a href="https://www.buymeacoffee.com/aritroghosh" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a></b></p>
 <p align="center">Reach out to me at <b>aritroghosh4@gmail.com</b></p>
@@ -16,11 +16,8 @@
 <p align="center"> 
 <a href="https://www.linkedin.com/in/aritroghosh4" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="c0d3-br34k3r" height="30" width="40" /></a>
   <a href="https://instagram.com/aritro_gg" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="c0d3-br34k3r" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/aspire_coder" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="aspire_coder" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/the_invincible_learner" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="the_invincible_learner" height="30" width="40" /></a>
+<a href="https://codeforces.com/profile/aritro_gg" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="aritro_gg" height="30" width="40" /></a>
 </p>
-
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=c0d3-br34k3r&show_icons=true&locale=en&layout=compact" alt="c0d3-br34k3r" /></p>
 
 <div >
 <!-- <p style="display: flex;" display="flex" align="center" ><img align="center" src="https://github-readme-stats.vercel.app/api?username=c0d3-br34k3r&show_icons=true&locale=en" alt="c0d3-br34k3r" /></p> -->
