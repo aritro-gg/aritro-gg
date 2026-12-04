@@ -9,13 +9,13 @@
 
 <!-- <p align="center"> <a href="https://github.com/c0d3-br34k3r/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=c0d3-br34k3r" alt="c0d3-br34k3r"/></a> </p> -->
   
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=c0d3-br34k3r&label=Profile%20views&color=green&style=flat" alt="c0d3-br34k3r" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=aritro-gg&label=Profile%20views&color=green&style=flat" alt="aritro-gg" /> </p>
 
 <h3 align="center">Connect with me:</h3>
 
 <p align="center"> 
-<a href="https://www.linkedin.com/in/aritroghosh4" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="c0d3-br34k3r" height="30" width="40" /></a>
-  <a href="https://instagram.com/aritro_gg" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="c0d3-br34k3r" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/aritroghosh4" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="aritro-gg" height="30" width="40" /></a>
+  <a href="https://instagram.com/aritro_gg" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="aritro-gg" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/aritro_gg" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="aritro_gg" height="30" width="40" /></a>
 </p>
 
